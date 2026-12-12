@@ -1,9 +1,9 @@
 name: Daily Stroller Price Check
 
 on:
-  schedule:
-    # 14:00 UTC = 17:00 българско време
-    - cron: "0 14 * * *"
+  # schedule:
+  # 14:00 UTC = 17:00 българско време
+  # - cron: "0 14 * * *"
   workflow_dispatch: {}  # позволява и ръчно пускане от GitHub интерфейса
 
 permissions:
