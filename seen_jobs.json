@@ -1,0 +1,157 @@
+{
+ "sites": {
+  "dev.bg - Customer Support": {
+   "fail_streak": 0,
+   "initialized": true,
+   "seen": {
+    "https://dev.bg/company/jobads/center-stars-b2b-technical-consultant-with-german/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/constructor-solutions-engineer-l2-b2b-saas-technical-support/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/constructor-support-engineer-l1/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/flat-rock-technology-customer-success-administrator-with-english-and-spanish-1/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-customer-success-programs-enablement-manager/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-low-touch-customer-success-manager-dach/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-low-touch-customer-success-manager/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-manager-customer-success/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-senior-customer-success-manager-german-speaking/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/n8n-strategic-customer-success-manager-dach/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/recruitedia-senior-customer-support-with-english-and-german-dutch-french-polish-or-swedish/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/redis-customer-success-manager-with-arabic/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/redis-customer-success-manager-with-german/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/yolta-customer-success-manager/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    }
+   }
+  },
+  "dev.bg - Technical Support": {
+   "fail_streak": 0,
+   "initialized": true,
+   "seen": {
+    "https://dev.bg/company/jobads/constructor-support-engineer-l1/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/constructor-vip-it-support-analyst/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/customertimes-bulgaria-incident-manager/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/delta-bg-spetsialist-tehnicheska-poddruzhka/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/escalations-engineer-redis-core/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/gtt-it-service-desk-administrator/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/hcltech-l2-system-engineer-unix-aix-and-linux/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/hcltech-technical-support-specialist-with-german/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/ict-strypes-mid-senior-support-engineer-5/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/indeavr-senior-hybrid-infrastructure-engineer/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/medlink-students-wordpress-crm-support-specialist/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/ns1-level-1-linux-technical-support/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/palo-alto-networks-senior-technical-support-engineer/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/palo-alto-networks-sr-technical-support-engineer-focused-services/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/quickbase-site-reliability-engineer-2/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/recruitedia-tech-support-agent-with-slovenian-english/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/softserve-bulgaria-infrastructure-network-firewall-engineer/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/supportyourapp-english-c1-technical-support-consultant-vps-trading/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/talent-hunter-linux-devops-tradeops-engineer-b2b/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/ttec-technical-support-specialist-with-german-and-english/": {
+     "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    }
+   }
+  },
+  "jobs.bg": {
+   "fail_streak": 1,
+   "initialized": false,
+   "seen": {}
+  }
+ }
+}
