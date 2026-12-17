@@ -2,8 +2,8 @@ name: Hourly Job Check
 
 on:
   schedule:
-    # на всеки час, в 15-ата минута (GitHub често забавя пусканията в началото на часа)
-    - cron: "15 * * * *"
+    # на всеки час, в 30-ата минута (GitHub често забавя пусканията в началото на часа)
+    - cron: "30 * * * *"
   workflow_dispatch:
     inputs:
       diagnose:
