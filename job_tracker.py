@@ -43,6 +43,7 @@ SITES = [
             "&domains%5B%5D=20&domains%5B%5D=21&is_distance_job=1"
         ),
         "link_regex": r"^https?://(www\.)?jobs\.bg/job/\d+",
+        "enabled": False,  # връща 403 (bot-защита) към сървърите на GitHub
     },
     {
         "name": "dev.bg - Customer Support",
