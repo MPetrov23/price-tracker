@@ -1,0 +1,64 @@
+name: Hourly Job Check
+
+on:
+  schedule:
+    # на всеки час, в 15-ата минута (GitHub често забавя пусканията в началото на часа)
+    - cron: "15 * * * *"
+  workflow_dispatch:
+    inputs:
+      diagnose:
+        description: "Само диагностика (без известия и без запис)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # за commit на seen_jobs.json
+
+concurrency:
+  group: job-tracker
+  cancel-in-progress: false
+
+jobs:
+  check-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Diagnose
+        if: ${{ github.event.inputs.diagnose == 'true' }}
+        run: python job_tracker.py --diagnose
+
+      - name: Upload debug HTML
+        if: ${{ github.event.inputs.diagnose == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-html
+          path: debug_*.html
+
+      - name: Run job tracker
+        if: ${{ github.event.inputs.diagnose != 'true' }}
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python job_tracker.py
+
+      - name: Save seen jobs back to repo
+        if: ${{ github.event.inputs.diagnose != 'true' }}
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add seen_jobs.json
+          if ! git diff --quiet --cached; then
+            git commit -m "Update seen jobs [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
