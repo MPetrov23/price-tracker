@@ -66,6 +66,10 @@
    "fail_streak": 0,
    "initialized": true,
    "seen": {
+    "https://dev.bg/company/jobads/constructor-solutions-engineer-l2-b2b-saas-technical-support/": {
+     "first_seen": "2026-12-18T11:12:54",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/constructor-support-engineer-l1/": {
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
@@ -149,7 +153,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 4,
+   "fail_streak": 5,
    "initialized": false,
    "seen": {}
   }
