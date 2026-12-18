@@ -138,6 +138,10 @@
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
     },
+    "https://dev.bg/company/jobads/supportyourapp-c1-english-cloud-support-engineer/": {
+     "first_seen": "2026-12-18T17:39:39",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/supportyourapp-english-c1-technical-support-consultant-vps-trading/": {
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
@@ -153,7 +157,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 5,
+   "fail_streak": 6,
    "initialized": false,
    "seen": {}
   }
