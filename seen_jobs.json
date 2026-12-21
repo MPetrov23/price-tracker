@@ -66,6 +66,10 @@
    "fail_streak": 0,
    "initialized": true,
    "seen": {
+    "https://dev.bg/company/jobads/cloudlinux-unified-support-engineer/": {
+     "first_seen": "2026-12-21T18:52:08",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/constructor-solutions-engineer-l2-b2b-saas-technical-support/": {
      "first_seen": "2026-12-18T11:12:54",
      "title": ""
@@ -92,6 +96,10 @@
     },
     "https://dev.bg/company/jobads/gtt-it-service-desk-administrator/": {
      "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/hcltech-applications-specialist/": {
+     "first_seen": "2026-12-21T18:52:08",
      "title": ""
     },
     "https://dev.bg/company/jobads/hcltech-l2-system-engineer-unix-aix-and-linux/": {
@@ -161,7 +169,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 19,
+   "fail_streak": 20,
    "initialized": false,
    "seen": {}
   }
