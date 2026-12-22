@@ -56,6 +56,10 @@
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
     },
+    "https://dev.bg/company/jobads/redis-customer-success-manager/": {
+     "first_seen": "2026-12-22T16:39:21",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/yolta-customer-success-manager/": {
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
@@ -169,7 +173,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 22,
+   "fail_streak": 23,
    "initialized": false,
    "seen": {}
   }
