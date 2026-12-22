@@ -169,7 +169,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 21,
+   "fail_streak": 22,
    "initialized": false,
    "seen": {}
   }
