@@ -70,6 +70,10 @@
    "fail_streak": 0,
    "initialized": true,
    "seen": {
+    "https://dev.bg/company/jobads/cloudlinux-unified-support-engineer-cet-latam/": {
+     "first_seen": "2026-12-23T17:11:44",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/cloudlinux-unified-support-engineer/": {
      "first_seen": "2026-12-21T18:52:08",
      "title": ""
@@ -100,6 +104,10 @@
     },
     "https://dev.bg/company/jobads/gtt-it-service-desk-administrator/": {
      "first_seen": "2026-12-17T11:24:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/gtt-technical-design-authority-aruba-sd-wan-expert/": {
+     "first_seen": "2026-12-23T17:11:44",
      "title": ""
     },
     "https://dev.bg/company/jobads/hcltech-applications-specialist/": {
@@ -177,7 +185,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 26,
+   "fail_streak": 27,
    "initialized": false,
    "seen": {}
   }
