@@ -36,6 +36,10 @@
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
     },
+    "https://dev.bg/company/jobads/n8n-senior-customer-success-manager-french-speaking/": {
+     "first_seen": "2026-12-29T10:45:52",
+     "title": ""
+    },
     "https://dev.bg/company/jobads/n8n-senior-customer-success-manager-german-speaking/": {
      "first_seen": "2026-12-17T11:24:08",
      "title": ""
@@ -76,6 +80,10 @@
     },
     "https://dev.bg/company/jobads/cloudlinux-unified-support-engineer/": {
      "first_seen": "2026-12-21T18:52:08",
+     "title": ""
+    },
+    "https://dev.bg/company/jobads/constructor-executive-it-engineer/": {
+     "first_seen": "2026-12-29T10:45:52",
      "title": ""
     },
     "https://dev.bg/company/jobads/constructor-solutions-engineer-l2-b2b-saas-technical-support/": {
@@ -185,7 +193,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 48,
+   "fail_streak": 49,
    "initialized": false,
    "seen": {}
   }
