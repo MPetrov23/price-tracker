@@ -193,7 +193,7 @@
    }
   },
   "jobs.bg": {
-   "fail_streak": 60,
+   "fail_streak": 61,
    "initialized": false,
    "seen": {}
   }
